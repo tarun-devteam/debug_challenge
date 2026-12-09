@@ -1,0 +1,21 @@
+{
+  "name": "todo-api-debug-challenge",
+  "version": "1.0.0",
+  "description": "Express todo API - debugging exercise",
+  "main": "server.js",
+  "scripts": {
+    "server": "nodemon --ignore scripts/ server.js",
+    "check": "node scripts/check.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
